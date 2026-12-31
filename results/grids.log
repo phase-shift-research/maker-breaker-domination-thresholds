@@ -1,0 +1,6 @@
+3 P3 x P1 (a'_2, b'_2)=(inf, 2) expected=(inf, 2) PASS
+3 P3 x P2 (a'_2, b'_2)=(2, 3) expected=(2, 3) PASS
+3 P3 x P3 (a'_2, b'_2)=(3, 2) expected=(3, 2) PASS
+3 P3 x P4 (a'_2, b'_2)=(4, 2) expected=(4, 2) PASS
+3 P3 x P5 (a'_2, b'_2)=(4, 2) expected=(4, 2) PASS
+3 P3 x P6 (a'_2, b'_2)=(4, 2) expected=(4, 2) PASS

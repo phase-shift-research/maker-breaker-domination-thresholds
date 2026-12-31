@@ -1,0 +1,9 @@
+1 n=1 connected=1 expected=1 checked=0 counterexamples=0 PASS
+1 n=2 connected=1 expected=1 checked=0 counterexamples=0 PASS
+1 n=3 connected=2 expected=2 checked=1 counterexamples=0 PASS
+1 n=4 connected=6 expected=6 checked=3 counterexamples=0 PASS
+1 n=5 connected=21 expected=21 checked=11 counterexamples=0 PASS
+1 n=6 connected=112 expected=112 checked=61 counterexamples=0 PASS
+1 n=7 connected=853 expected=853 checked=507 counterexamples=0 PASS
+1 n=8 connected=11117 expected=11117 checked=7442 counterexamples=0 PASS
+1 n=9 connected=261080 expected=261080 checked=197772 counterexamples=0 PASS

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Code is licensed under MIT (LICENSE); text and result files are licensed under CC BY 4.0 (LICENSE-DATA.txt)."
+title: "Sharpness of the degree bound in Staller-first biased Maker-Breaker domination: minimum order and grids of width three"
+authors:
+  - family-names: Sato
+    given-names: Kenji
+    affiliation: "phase-shift-research (independent)"
+version: 1.0.0
+date-released: 2026-12-31
